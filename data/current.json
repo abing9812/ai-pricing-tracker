@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:57:38Z",
+  "generated_at": "2026-12-01T17:25:34Z",
   "providers": {
     "openai": {
       "display_name": "OpenAI",
@@ -1880,8 +1880,8 @@
         {
           "id": "gemini-4-carbon",
           "display_name": "gemini-4-carbon",
-          "input_price_per_mtok": 2.0,
-          "output_price_per_mtok": 10.0,
+          "input_price_per_mtok": 4.0,
+          "output_price_per_mtok": 20.0,
           "context_window": null,
           "currency": "USD",
           "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
@@ -1891,17 +1891,26 @@
             "context_window": "unavailable"
           },
           "raw": {
-            "input": "$2.00 through November 30, 2026. $4.00 starting December 1, 2026.",
-            "output": "$10.00 through November 30, 2026. $20.00 starting December 1, 2026."
+            "input": "$4.00",
+            "output": "$20.00"
           },
           "last_seen": "2026-12-01",
-          "last_changed": "2026-11-10"
+          "needs_review": true,
+          "review_reasons": [
+            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
+            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
+          ],
+          "pending_reviews": [
+            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
+            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
+          ],
+          "last_changed": "2026-12-01"
         },
         {
           "id": "gemini-4-argon",
           "display_name": "gemini-4-argon",
-          "input_price_per_mtok": 2.0,
-          "output_price_per_mtok": 10.0,
+          "input_price_per_mtok": 4.0,
+          "output_price_per_mtok": 20.0,
           "context_window": null,
           "currency": "USD",
           "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-argon",
@@ -1911,11 +1920,20 @@
             "context_window": "unavailable"
           },
           "raw": {
-            "input": "$2.00 through November 30, 2026. $4.00 starting December 1, 2026.",
-            "output": "$10.00 through November 30, 2026. $20.00 starting December 1, 2026."
+            "input": "$4.00",
+            "output": "$20.00"
           },
           "last_seen": "2026-12-01",
-          "last_changed": "2026-10-13"
+          "needs_review": true,
+          "review_reasons": [
+            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
+            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
+          ],
+          "pending_reviews": [
+            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
+            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
+          ],
+          "last_changed": "2026-12-01"
         },
         {
           "id": "gemini-4-neon",

@@ -927,5 +927,45 @@
     "model": "genie-4",
     "type": "new_model",
     "source_url": "https://aistudio.google.com/docs/pricing#genie-4"
+  },
+  {
+    "date": "2026-12-01",
+    "provider": "google",
+    "model": "gemini-4-carbon",
+    "type": "price_change",
+    "field": "input_price_per_mtok",
+    "old": 2.0,
+    "new": 4.0,
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-carbon"
+  },
+  {
+    "date": "2026-12-01",
+    "provider": "google",
+    "model": "gemini-4-carbon",
+    "type": "price_change",
+    "field": "output_price_per_mtok",
+    "old": 10.0,
+    "new": 20.0,
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-carbon"
+  },
+  {
+    "date": "2026-12-01",
+    "provider": "google",
+    "model": "gemini-4-argon",
+    "type": "price_change",
+    "field": "input_price_per_mtok",
+    "old": 2.0,
+    "new": 4.0,
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-argon"
+  },
+  {
+    "date": "2026-12-01",
+    "provider": "google",
+    "model": "gemini-4-argon",
+    "type": "price_change",
+    "field": "output_price_per_mtok",
+    "old": 10.0,
+    "new": 20.0,
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-argon"
   }
 ]
