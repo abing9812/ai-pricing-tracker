@@ -967,5 +967,19 @@
     "old": 10.0,
     "new": 20.0,
     "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-argon"
+  },
+  {
+    "date": "2026-12-02",
+    "provider": "google",
+    "model": "gemini-2.5-pro",
+    "type": "removed_model",
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-2.5-pro"
+  },
+  {
+    "date": "2026-12-02",
+    "provider": "google",
+    "model": "gemini-2.5-flash",
+    "type": "removed_model",
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-2.5-flash"
   }
 ]
