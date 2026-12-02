@@ -981,5 +981,26 @@
     "model": "gemini-2.5-flash",
     "type": "removed_model",
     "source_url": "https://aistudio.google.com/docs/pricing#gemini-2.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "provider": "google",
+    "model": "gemini-4-live",
+    "type": "new_model",
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-live"
+  },
+  {
+    "date": "2026-12-02",
+    "provider": "google",
+    "model": "gemini-4-live-translate",
+    "type": "new_model",
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-live-translate"
+  },
+  {
+    "date": "2026-12-02",
+    "provider": "google",
+    "type": "policy_change",
+    "label": "Prohibited use policy",
+    "source_url": "https://policies.google.com/terms/generative-ai/use-policy"
   }
 ]

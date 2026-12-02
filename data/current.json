@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:51:40Z",
+  "generated_at": "2026-12-02T22:45:01Z",
   "providers": {
     "openai": {
       "display_name": "OpenAI",
@@ -1907,35 +1907,6 @@
           "last_changed": "2026-12-01"
         },
         {
-          "id": "gemini-4-argon",
-          "display_name": "gemini-4-argon",
-          "input_price_per_mtok": 4.0,
-          "output_price_per_mtok": 20.0,
-          "context_window": null,
-          "currency": "USD",
-          "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-argon",
-          "field_status": {
-            "input_price_per_mtok": "ok",
-            "output_price_per_mtok": "ok",
-            "context_window": "unavailable"
-          },
-          "raw": {
-            "input": "$4.00",
-            "output": "$20.00"
-          },
-          "last_seen": "2026-12-02",
-          "needs_review": true,
-          "review_reasons": [
-            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
-            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
-          ],
-          "pending_reviews": [
-            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
-            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
-          ],
-          "last_changed": "2026-12-01"
-        },
-        {
           "id": "gemini-4-neon",
           "display_name": "gemini-4-neon",
           "input_price_per_mtok": 3.0,
@@ -1974,6 +1945,75 @@
           },
           "last_seen": "2026-12-02",
           "last_changed": "2026-11-12"
+        },
+        {
+          "id": "gemini-4-live",
+          "display_name": "gemini-4-live",
+          "input_price_per_mtok": 0.75,
+          "output_price_per_mtok": 4.5,
+          "context_window": null,
+          "currency": "USD",
+          "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-live",
+          "field_status": {
+            "input_price_per_mtok": "ok",
+            "output_price_per_mtok": "ok",
+            "context_window": "unavailable"
+          },
+          "raw": {
+            "input": "$0.75 (text) $3.00 or $0.005/min (audio) $1.00 or $0.002/min (image/video)",
+            "output": "$4.50 (text) $12.00 or $0.018/min (audio)"
+          },
+          "last_seen": "2026-12-02",
+          "last_changed": "2026-12-02"
+        },
+        {
+          "id": "gemini-4-live-translate",
+          "display_name": "gemini-4-live-translate",
+          "input_price_per_mtok": 3.5,
+          "output_price_per_mtok": 21.0,
+          "context_window": null,
+          "currency": "USD",
+          "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-live-translate",
+          "field_status": {
+            "input_price_per_mtok": "ok",
+            "output_price_per_mtok": "ok",
+            "context_window": "unavailable"
+          },
+          "raw": {
+            "input": "$3.50 or $0.0053/min* (audio)",
+            "output": "$21.00 or $0.0315/min* (audio)"
+          },
+          "last_seen": "2026-12-02",
+          "last_changed": "2026-12-02"
+        },
+        {
+          "id": "gemini-4-argon",
+          "display_name": "gemini-4-argon",
+          "input_price_per_mtok": 4.0,
+          "output_price_per_mtok": 20.0,
+          "context_window": null,
+          "currency": "USD",
+          "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-argon",
+          "field_status": {
+            "input_price_per_mtok": "ok",
+            "output_price_per_mtok": "ok",
+            "context_window": "unavailable"
+          },
+          "raw": {
+            "input": "$4.00",
+            "output": "$20.00"
+          },
+          "last_seen": "2026-12-02",
+          "needs_review": true,
+          "review_reasons": [
+            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
+            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
+          ],
+          "pending_reviews": [
+            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
+            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
+          ],
+          "last_changed": "2026-12-01"
         },
         {
           "id": "gemini-3.8-flash",
@@ -2658,10 +2698,17 @@
         {
           "label": "Prohibited use policy",
           "url": "https://policies.google.com/terms/generative-ai/use-policy",
-          "content_hash": "sha256:9773ee5892553802d9040e2b15dea71258ff2d0f14e805cbe5444cae97e41760",
+          "content_hash": "sha256:91bf649bc31bf192c33d7394c5e2faa71314eff20f95987c4858870be5a832a4",
           "hash_method": "body-v2",
           "acknowledged_at": "2026-08-03",
-          "last_changed": "2026-08-01"
+          "last_changed": "2026-12-02",
+          "needs_review": true,
+          "review_reasons": [
+            "2026-12-02 政策頁內容有變動，請人工檢視"
+          ],
+          "pending_reviews": [
+            "2026-12-02 政策頁內容有變動，請人工檢視"
+          ]
         }
       ],
       "notes": [
