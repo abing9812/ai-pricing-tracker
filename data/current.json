@@ -1,13 +1,84 @@
 {
-  "generated_at": "2026-12-08T11:52:50Z",
+  "generated_at": "2026-12-08T20:42:57Z",
   "providers": {
     "openai": {
       "display_name": "OpenAI",
       "pricing_url": "https://developers.openai.com/api/docs/pricing",
       "news_url": "https://developers.openai.com/api/docs/changelog",
-      "fetch_status": "failed",
-      "fetch_error": "抓取失敗：定價頁找不到「Cyber models」段落，頁面結構可能改了",
+      "fetch_status": "ok",
       "models": [
+        {
+          "id": "gpt-6.2-astra",
+          "display_name": "gpt-6.2-astra",
+          "input_price_per_mtok": 8.0,
+          "output_price_per_mtok": 40.0,
+          "context_window": null,
+          "currency": "USD",
+          "source_url": "https://developers.openai.com/api/docs/pricing",
+          "field_status": {
+            "input_price_per_mtok": "ok",
+            "output_price_per_mtok": "ok",
+            "context_window": "unavailable"
+          },
+          "raw": {
+            "label": "gpt-6.2-astra",
+            "tier": "standard",
+            "cells": [
+              "gpt-6.2-astra",
+              "$8.00",
+              "$40.00",
+              "$0.40",
+              "$10.00",
+              "$20.00",
+              "$16.00",
+              "$60.00",
+              "$0.80",
+              "$20.00",
+              "$40.00"
+            ],
+            "long_context_input_per_mtok": 16.0,
+            "long_context_output_per_mtok": 60.0,
+            "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
+          },
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-12-08"
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "display_name": "gpt-6.2-sol",
+          "input_price_per_mtok": 2.0,
+          "output_price_per_mtok": 10.0,
+          "context_window": null,
+          "currency": "USD",
+          "source_url": "https://developers.openai.com/api/docs/pricing",
+          "field_status": {
+            "input_price_per_mtok": "ok",
+            "output_price_per_mtok": "ok",
+            "context_window": "unavailable"
+          },
+          "raw": {
+            "label": "gpt-6.2-sol",
+            "tier": "standard",
+            "cells": [
+              "gpt-6.2-sol",
+              "$2.00",
+              "$10.00",
+              "$0.10",
+              "$2.50",
+              "$5.00",
+              "$4.00",
+              "$15.00",
+              "$0.20",
+              "$5.00",
+              "$10.00"
+            ],
+            "long_context_input_per_mtok": 4.0,
+            "long_context_output_per_mtok": 15.0,
+            "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
+          },
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-12-08"
+        },
         {
           "id": "gpt-6-astra",
           "display_name": "gpt-6-astra",
@@ -41,12 +112,8 @@
             "long_context_output_per_mtok": 75.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-09-04",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-09-04"
         },
         {
           "id": "gpt-6.1-sol",
@@ -81,12 +148,8 @@
             "long_context_output_per_mtok": 15.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-09-29",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-09-29"
         },
         {
           "id": "gpt-6.1-terra",
@@ -121,12 +184,8 @@
             "long_context_output_per_mtok": 7.5,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-10-26",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-10-26"
         },
         {
           "id": "gpt-6-luna",
@@ -161,12 +220,8 @@
             "long_context_output_per_mtok": 0.75,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-09-23",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-09-23"
         },
         {
           "id": "gpt-6-sol",
@@ -201,18 +256,14 @@
             "long_context_output_per_mtok": 15.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-09-23",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-09-23"
         },
         {
           "id": "gpt-5.6-sol",
           "display_name": "gpt-5.6-sol",
-          "input_price_per_mtok": 4.0,
-          "output_price_per_mtok": 20.0,
+          "input_price_per_mtok": 5.0,
+          "output_price_per_mtok": 30.0,
           "context_window": null,
           "currency": "USD",
           "source_url": "https://developers.openai.com/api/docs/pricing",
@@ -226,27 +277,23 @@
             "tier": "standard",
             "cells": [
               "gpt-5.6-sol",
-              "$4.00",
-              "$20.00",
-              "$0.40",
               "$5.00",
-              "$10.00",
-              "$8.00",
               "$30.00",
-              "$0.80",
+              "$0.50",
+              "$6.25",
+              "$12.50",
               "$10.00",
-              "$20.00"
+              "$45.00",
+              "$1.00",
+              "$12.50",
+              "$25.00"
             ],
-            "long_context_input_per_mtok": 8.0,
-            "long_context_output_per_mtok": 30.0,
+            "long_context_input_per_mtok": 10.0,
+            "long_context_output_per_mtok": 45.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-08-22",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-12-08"
         },
         {
           "id": "gpt-5.6-terra",
@@ -281,12 +328,8 @@
             "long_context_output_per_mtok": 18.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-31",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-31"
         },
         {
           "id": "gpt-5.6-luna",
@@ -321,12 +364,8 @@
             "long_context_output_per_mtok": 1.8,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-31",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-31"
         },
         {
           "id": "gpt-5.5",
@@ -361,12 +400,8 @@
             "long_context_output_per_mtok": 45.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5.5-pro",
@@ -401,12 +436,8 @@
             "long_context_output_per_mtok": 270.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5.4",
@@ -441,12 +472,8 @@
             "long_context_output_per_mtok": 22.5,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5.4-pro",
@@ -481,12 +508,8 @@
             "long_context_output_per_mtok": 270.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5.4-mini",
@@ -511,12 +534,8 @@
               "$0.075"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5.4-nano",
@@ -541,12 +560,8 @@
               "$0.02"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5.2",
@@ -571,12 +586,8 @@
               "$0.175"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5.2-pro",
@@ -601,12 +612,8 @@
               "-"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5.1",
@@ -631,12 +638,8 @@
               "$0.125"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5",
@@ -661,12 +664,8 @@
               "$0.125"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5-mini",
@@ -691,12 +690,8 @@
               "$0.025"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5-nano",
@@ -721,12 +716,8 @@
               "$0.005"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-5-pro",
@@ -751,12 +742,8 @@
               "-"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-4.1",
@@ -781,12 +768,8 @@
               "$0.50"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-4.1-mini",
@@ -811,12 +794,8 @@
               "$0.10"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-4o",
@@ -841,12 +820,8 @@
               "$1.25"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-4o-mini",
@@ -871,12 +846,8 @@
               "$0.075"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "o3-pro",
@@ -901,12 +872,8 @@
               "-"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "o3",
@@ -931,12 +898,8 @@
               "$0.50"
             ]
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-17",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-17"
         },
         {
           "id": "gpt-6-cyber",
@@ -952,28 +915,33 @@
             "context_window": "unavailable"
           },
           "raw": {
-            "label": "gpt-6-cyber",
             "tier": "standard",
-            "cells": [
-              "gpt-6-cyber",
-              "$20.00",
-              "$100.00",
-              "$2.00",
-              "$25.00",
-              "$50.00",
-              "-",
-              "-",
-              "-",
-              "-",
-              "-"
-            ]
+            "contexts": {
+              "short": [
+                "Cyber — Trusted Access: Daybreak",
+                "gpt-6-cyber (short context)",
+                "$20.00",
+                "$100.00",
+                "$2.00",
+                "$25.00",
+                "$50.00"
+              ],
+              "long": [
+                "Cyber — Trusted Access: Daybreak",
+                "gpt-6-cyber (long context)",
+                "$40.00",
+                "$150.00",
+                "$4.00",
+                "$50.00",
+                "$100.00"
+              ]
+            },
+            "long_context_input_per_mtok": 40.0,
+            "long_context_output_per_mtok": 150.0,
+            "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-11-05",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-11-05"
         },
         {
           "id": "gpt-5.6-cyber",
@@ -989,32 +957,34 @@
             "context_window": "unavailable"
           },
           "raw": {
-            "label": "gpt-5.6-cyber",
             "tier": "standard",
-            "cells": [
-              "gpt-5.6-cyber",
-              "$12.50",
-              "$75.00",
-              "$1.25",
-              "$15.625",
-              "$31.25",
-              "-",
-              "-",
-              "-",
-              "-",
-              "-"
-            ]
+            "contexts": {
+              "short": [
+                "Cyber — Trusted Access: Daybreak",
+                "gpt-5.6-cyber (short context)",
+                "$12.50",
+                "$75.00",
+                "$1.25",
+                "$15.625",
+                "$31.25"
+              ],
+              "long": [
+                "Cyber — Trusted Access: Daybreak",
+                "gpt-5.6-cyber (long context)",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ]
+            }
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-10-21",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-10-21"
         },
         {
-          "id": "gpt-5.5-cyber",
-          "display_name": "gpt-5.5-cyber",
+          "id": "gpt-5.5-cyber-preview",
+          "display_name": "gpt-5.5-cyber-preview",
           "input_price_per_mtok": 12.5,
           "output_price_per_mtok": 75.0,
           "context_window": null,
@@ -1026,28 +996,30 @@
             "context_window": "unavailable"
           },
           "raw": {
-            "label": "gpt-5.5-cyber",
             "tier": "standard",
-            "cells": [
-              "gpt-5.5-cyber",
-              "$12.50",
-              "$75.00",
-              "$1.25",
-              "-",
-              "-",
-              "-",
-              "-",
-              "-",
-              "-",
-              "-"
-            ]
+            "contexts": {
+              "short": [
+                "Cyber — Trusted Access: Daybreak",
+                "gpt-5.5-cyber-preview (short context)",
+                "$12.50",
+                "$75.00",
+                "$1.25",
+                "-",
+                "-"
+              ],
+              "long": [
+                "Cyber — Trusted Access: Daybreak",
+                "gpt-5.5-cyber-preview (long context)",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ]
+            }
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-10-21",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-10-21"
         },
         {
           "id": "gpt-image-2.6-sunburst",
@@ -1083,12 +1055,8 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-11-05",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-11-05"
         },
         {
           "id": "gpt-image-2.6-flare",
@@ -1124,12 +1092,8 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-11-05",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-11-05"
         },
         {
           "id": "gpt-image-2.5-sunburst",
@@ -1165,12 +1129,8 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-09-09",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-09-09"
         },
         {
           "id": "gpt-image-2.5-flare",
@@ -1206,12 +1166,8 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-09-09",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-09-09"
         },
         {
           "id": "gpt-image-2",
@@ -1247,135 +1203,8 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-31",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
-        },
-        {
-          "id": "gpt-image-1.5",
-          "display_name": "gpt-image-1.5",
-          "input_price_per_mtok": 5.0,
-          "output_price_per_mtok": 32.0,
-          "context_window": null,
-          "currency": "USD",
-          "source_url": "https://developers.openai.com/api/docs/pricing",
-          "field_status": {
-            "input_price_per_mtok": "ok",
-            "output_price_per_mtok": "ok",
-            "context_window": "unavailable"
-          },
-          "modality": "image",
-          "raw": {
-            "tier": "standard",
-            "modalities": {
-              "image": [
-                "gpt-image-1.5",
-                "Image",
-                "$8.00",
-                "$32.00",
-                "$2.00"
-              ],
-              "text": [
-                "gpt-image-1.5",
-                "Text",
-                "$5.00",
-                "$10.00",
-                "$1.25"
-              ]
-            },
-            "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
-          },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-31",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
-        },
-        {
-          "id": "gpt-image-1-mini",
-          "display_name": "gpt-image-1-mini",
-          "input_price_per_mtok": 2.0,
-          "output_price_per_mtok": 8.0,
-          "context_window": null,
-          "currency": "USD",
-          "source_url": "https://developers.openai.com/api/docs/pricing",
-          "field_status": {
-            "input_price_per_mtok": "ok",
-            "output_price_per_mtok": "ok",
-            "context_window": "unavailable"
-          },
-          "modality": "image",
-          "raw": {
-            "tier": "standard",
-            "modalities": {
-              "image": [
-                "gpt-image-1-mini",
-                "Image",
-                "$2.50",
-                "$8.00",
-                "$0.25"
-              ],
-              "text": [
-                "gpt-image-1-mini",
-                "Text",
-                "$2.00",
-                "-",
-                "$0.20"
-              ]
-            },
-            "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
-          },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-31",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
-        },
-        {
-          "id": "chatgpt-image-latest",
-          "display_name": "chatgpt-image-latest",
-          "input_price_per_mtok": 5.0,
-          "output_price_per_mtok": 32.0,
-          "context_window": null,
-          "currency": "USD",
-          "source_url": "https://developers.openai.com/api/docs/pricing",
-          "field_status": {
-            "input_price_per_mtok": "ok",
-            "output_price_per_mtok": "ok",
-            "context_window": "unavailable"
-          },
-          "modality": "image",
-          "raw": {
-            "tier": "standard",
-            "modalities": {
-              "image": [
-                "chatgpt-image-latest",
-                "Image",
-                "$8.00",
-                "$32.00",
-                "$2.00"
-              ],
-              "text": [
-                "chatgpt-image-latest",
-                "Text",
-                "$5.00",
-                "$10.00",
-                "$1.25"
-              ]
-            },
-            "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
-          },
-          "last_seen": "2026-11-09",
-          "last_changed": "2026-07-31",
-          "needs_review": true,
-          "review_reasons": [
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-07-31"
         }
       ],
       "policy_pages": [
@@ -1383,20 +1212,14 @@
           "label": "Usage policies",
           "url": "https://openai.com/policies/usage-policies/",
           "content_hash": "sha256:8cf06694c49a3bff312e8f4727c76c0ccc457322a321d3e835ee302956ce8dde",
-          "fetch_error": "GET https://openai.com/policies/usage-policies/ 失敗：403 Client Error: Forbidden for url: https://openai.com/policies/usage-policies/",
-          "acknowledged_at": "2026-11-07",
-          "last_changed": "2026-11-07",
           "hash_method": "body-v2",
-          "needs_review": true,
-          "review_reasons": [
-            "政策頁抓取失敗，無法自動比對，請開連結看最新版本",
-            "本次抓取失敗，畫面上是上次的資料"
-          ]
+          "acknowledged_at": "2026-11-07",
+          "last_changed": "2026-11-07"
         }
       ],
-      "needs_review": true,
-      "review_reasons": [
-        "抓取失敗：定價頁找不到「Cyber models」段落，頁面結構可能改了"
+      "notes": [
+        "context window 官方定價頁未提供；價格為 standard 分級的短情境（≤272K）區間價。",
+        "繪圖模型（gpt-image 系列）：輸入價為文字提示、輸出價為圖片輸出，皆為每百萬 token；圖片輸入（編輯／參考圖）與快取價請點官方連結或見 raw。"
       ]
     },
     "anthropic": {
@@ -1856,20 +1679,12 @@
         {
           "label": "Usage policies",
           "url": "https://www.anthropic.com/legal/aup",
-          "content_hash": "sha256:67720b6ec7bc7dd2bf1c4cec755a576c8129826651b2add976ddd73439c605ff",
+          "content_hash": "sha256:a9ce422ae3c73c080e2afa1c3e4f08c9977ee0bdc16245573941b8aee502d2fe",
           "hash_method": "body-v2",
-          "needs_review": true,
-          "review_reasons": [
-            "2026-11-09 政策頁內容有變動，請人工檢視"
-          ],
-          "pending_reviews": [
-            "2026-11-09 政策頁內容有變動，請人工檢視"
-          ],
-          "acknowledged_at": "2026-11-07",
-          "last_changed": "2026-11-09"
+          "acknowledged_at": "2026-12-08",
+          "last_changed": "2026-12-08"
         }
-      ],
-      "needs_review": true
+      ]
     },
     "google": {
       "display_name": "Google Gemini",
@@ -1895,16 +1710,8 @@
             "output": "$20.00"
           },
           "last_seen": "2026-12-08",
-          "needs_review": true,
-          "review_reasons": [
-            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
-            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
-          ],
-          "pending_reviews": [
-            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
-            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
-          ],
-          "last_changed": "2026-12-01"
+          "last_changed": "2026-12-01",
+          "acknowledged_at": "2026-12-08"
         },
         {
           "id": "gemini-4-neon",
@@ -2004,16 +1811,8 @@
             "output": "$20.00"
           },
           "last_seen": "2026-12-08",
-          "needs_review": true,
-          "review_reasons": [
-            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
-            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
-          ],
-          "pending_reviews": [
-            "input_price_per_mtok 單次變動 2.0 → 4.0，幅度超過 ±50%，疑似解析錯位",
-            "output_price_per_mtok 單次變動 10.0 → 20.0，幅度超過 ±50%，疑似解析錯位"
-          ],
-          "last_changed": "2026-12-01"
+          "last_changed": "2026-12-01",
+          "acknowledged_at": "2026-12-08"
         },
         {
           "id": "gemini-3.8-flash",
@@ -2254,6 +2053,26 @@
           },
           "last_seen": "2026-12-08",
           "last_changed": "2026-07-17"
+        },
+        {
+          "id": "gemini-nano-banana-3",
+          "display_name": "gemini-nano-banana-3",
+          "input_price_per_mtok": 1.5,
+          "output_price_per_mtok": 7.5,
+          "context_window": null,
+          "currency": "USD",
+          "source_url": "https://aistudio.google.com/docs/pricing#gemini-nano-banana-3",
+          "field_status": {
+            "input_price_per_mtok": "ok",
+            "output_price_per_mtok": "ok",
+            "context_window": "unavailable"
+          },
+          "raw": {
+            "input": "$1.50 (text/image/video)",
+            "output": "$7.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K image, $0.0504 per 2K image, $0.113 per 4K image, and $0.3402 per 8K image."
+          },
+          "last_seen": "2026-12-08",
+          "last_changed": "2026-12-08"
         },
         {
           "id": "gemini-nano-banana-2.1",
@@ -2529,7 +2348,7 @@
           "source_url": "https://aistudio.google.com/docs/pricing#gemini-decision",
           "field_status": {
             "input_price_per_mtok": "ok",
-            "output_price_per_mtok": "needs_review",
+            "output_price_per_mtok": "unavailable",
             "context_window": "unavailable"
           },
           "raw": {
@@ -2537,10 +2356,6 @@
             "output": "Not applicable (0 output tokens)"
           },
           "last_seen": "2026-12-08",
-          "needs_review": true,
-          "review_reasons": [
-            "output_price_per_mtok 解析不到值，沿用上次的數字"
-          ],
           "last_changed": "2026-11-11"
         },
         {
@@ -2640,58 +2455,6 @@
           },
           "last_seen": "2026-12-08",
           "last_changed": "2026-09-11"
-        },
-        {
-          "id": "gemini-2.5-pro",
-          "display_name": "gemini-2.5-pro",
-          "input_price_per_mtok": 1.25,
-          "output_price_per_mtok": 10.0,
-          "context_window": null,
-          "currency": "USD",
-          "source_url": "https://aistudio.google.com/docs/pricing#gemini-2.5-pro",
-          "field_status": {
-            "input_price_per_mtok": "ok",
-            "output_price_per_mtok": "ok",
-            "context_window": "unavailable"
-          },
-          "raw": {
-            "input": "$1.25, prompts <= 200k tokens $2.50, prompts > 200k tokens",
-            "output": "$10.00, prompts <= 200k tokens $15.00, prompts > 200k"
-          },
-          "last_seen": "2026-12-01",
-          "last_changed": "2026-07-17",
-          "status": "missing",
-          "missing_since": "2026-12-02",
-          "needs_review": true,
-          "review_reasons": [
-            "2026-12-02 起來源就沒再出現，已保留舊資料待確認是否真的下架"
-          ]
-        },
-        {
-          "id": "gemini-2.5-flash",
-          "display_name": "gemini-2.5-flash",
-          "input_price_per_mtok": 0.3,
-          "output_price_per_mtok": 2.5,
-          "context_window": null,
-          "currency": "USD",
-          "source_url": "https://aistudio.google.com/docs/pricing#gemini-2.5-flash",
-          "field_status": {
-            "input_price_per_mtok": "ok",
-            "output_price_per_mtok": "ok",
-            "context_window": "unavailable"
-          },
-          "raw": {
-            "input": "$0.30 (text / image / video) $1.00 (audio)",
-            "output": "$2.50"
-          },
-          "last_seen": "2026-12-01",
-          "last_changed": "2026-07-17",
-          "status": "missing",
-          "missing_since": "2026-12-02",
-          "needs_review": true,
-          "review_reasons": [
-            "2026-12-02 起來源就沒再出現，已保留舊資料待確認是否真的下架"
-          ]
         }
       ],
       "policy_pages": [
@@ -2700,14 +2463,7 @@
           "url": "https://policies.google.com/terms/generative-ai/use-policy",
           "content_hash": "sha256:91bf649bc31bf192c33d7394c5e2faa71314eff20f95987c4858870be5a832a4",
           "hash_method": "body-v2",
-          "needs_review": true,
-          "review_reasons": [
-            "2026-12-02 政策頁內容有變動，請人工檢視"
-          ],
-          "pending_reviews": [
-            "2026-12-02 政策頁內容有變動，請人工檢視"
-          ],
-          "acknowledged_at": "2026-08-03",
+          "acknowledged_at": "2026-12-08",
           "last_changed": "2026-12-02"
         }
       ],
@@ -2716,8 +2472,7 @@
         "lyria-3-5 的計價單位不是每百萬 token（表頭：Feature | Free Tier | Paid Tier, per request in USD），已略過。",
         "lyria-3 的計價單位不是每百萬 token（表頭：Feature | Free Tier | Paid Tier, per request in USD），已略過。",
         "pricing-for-agents 的計價單位不是每百萬 token（表頭：Feature | Model | Tools），已略過。"
-      ],
-      "needs_review": true
+      ]
     },
     "deepseek": {
       "display_name": "DeepSeek",

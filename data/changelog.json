@@ -1002,5 +1002,74 @@
     "type": "policy_change",
     "label": "Prohibited use policy",
     "source_url": "https://policies.google.com/terms/generative-ai/use-policy"
+  },
+  {
+    "date": "2026-12-08",
+    "provider": "openai",
+    "model": "gpt-6.2-astra",
+    "type": "new_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-08",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "type": "new_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-08",
+    "provider": "openai",
+    "model": "gpt-5.6-sol",
+    "type": "price_change",
+    "field": "input_price_per_mtok",
+    "old": 4.0,
+    "new": 5.0,
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-08",
+    "provider": "openai",
+    "model": "gpt-5.6-sol",
+    "type": "price_change",
+    "field": "output_price_per_mtok",
+    "old": 20.0,
+    "new": 30.0,
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-08",
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "type": "removed_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-08",
+    "provider": "openai",
+    "model": "gpt-image-1-mini",
+    "type": "removed_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-08",
+    "provider": "openai",
+    "model": "chatgpt-image-latest",
+    "type": "removed_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-08",
+    "provider": "anthropic",
+    "type": "policy_change",
+    "label": "Usage policies",
+    "source_url": "https://www.anthropic.com/legal/aup"
+  },
+  {
+    "date": "2026-12-08",
+    "provider": "google",
+    "model": "gemini-nano-banana-3",
+    "type": "new_model",
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-nano-banana-3"
   }
 ]
