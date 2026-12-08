@@ -130,6 +130,15 @@ check("Not available → 輸入價 unavailable",
 check("Not available → 輸出價 unavailable",
       gemma and gemma["field_status"]["output_price_per_mtok"] == "unavailable", gemma)
 
+decision = parse(tabbed("decision", tab("Standard", [
+    ("Input price", "Free of charge", "$0.10"),
+    ("Output price", "Not applicable (0 output tokens)", "Not applicable (0 output tokens)"),
+]))).get("decision")
+check("Not applicable (0 output tokens) → 輸出價 unavailable",
+      decision and decision["input_price_per_mtok"] == 0.1
+      and decision["output_price_per_mtok"] is None
+      and decision["field_status"]["output_price_per_mtok"] == "unavailable", decision)
+
 # 只認明確的字：讀不懂的內容仍要進待覆核，不能被一起吞掉。
 weird = parse(tabbed("weird", tab("Standard", [
     ("Input price", "Free of charge", "TBD"),

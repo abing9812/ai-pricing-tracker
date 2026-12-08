@@ -18,9 +18,9 @@
     Input / Output 單一欄位表。兩張都要解析，欄位各自依表頭找。
 
 繪圖模型（2026-07-31 加入追蹤）：
-  - 在「Image generation models」段落，Markdown 標題全叫「Grouped Pricing Table
-    data」（全頁重複九次），無法用標題定位，只能靠純文字標記夾出範圍：
-    區名行 → 「Standard」 → 表格 →「Batch」。
+  - 在「Images」段落（2026-11-10 前叫「Image generation models」），Markdown 標題
+    全叫「Grouped Pricing Table data」（全頁重複多次），無法用標題定位，只能靠
+    純文字標記夾出範圍：區名行 → 「Standard」 → 第一張表。
   - 每個模型拆成 Image / Text 兩列（Modality 欄）。文字提示進、圖片出是主要用法，
     所以輸入價取 Text 列、輸出價取 Image 列，皆為每百萬 token；圖片輸入
     （編輯／參考圖）與快取價留在 raw 備查。
@@ -28,9 +28,10 @@
     本 schema，不追蹤（見 README 已知缺口）。
 
 資安模型（2026-10-21 加入追蹤）：
-  - 在「Cyber models」段落，有自己的「### Standard pricing data」標題，格式同主表。
-    主表的標題搜尋只會命中第一個，所以這段靠區名行另外夾出來解析。
-  - 表裡會重列主表已有的通用模型，以主表為準、只收 Cyber 表獨有的 id。
+  - 2026-11-10 起併進「Specialized models」大表，靠 Category 欄只取 Cyber 開頭的列；
+    同表的 Life Sciences／Legal／Healthcare／Codex／Embedding 等不追蹤。
+  - 每個模型拆成 (short context) / (long context) 兩列，口徑同主表：
+    主要價格取短情境列，長情境價記進 raw。
 
 已知缺口：定價頁沒有 context window，模型頁又是逐一分頁 + tailwind class，
 太脆弱不值得每天抓 50 次，因此 context_window 標為 unavailable（見 README）。
@@ -116,46 +117,39 @@ def _named_section(md: str, name: str) -> str:
     return section
 
 
-CYBER_SECTION = "Cyber models"
+def _section_standard_table(md: str, name: str) -> list[list[str]]:
+    """取出某個區名段落裡 Standard 分級的表格。
 
-
-def _cyber_tables(md: str) -> list[list[list[str]]]:
-    """取出「Cyber models」段落裡的 Standard 價格表（2026-10-21 加入追蹤）。
-
-    段落裡也有一個「### Standard pricing data」標題，表格格式跟主表相同，
-    所以夾出段落之後直接交給 _standard_tables。
+    這些段落的 Markdown 標題不可用（全頁好幾個「Grouped Pricing Table data」），
+    改用純文字標記：「Standard」到下一個分級標記之間的第一張表。
     """
-    return _standard_tables(_named_section(md, CYBER_SECTION))
-
-
-IMAGE_SECTION = "Image generation models"
-
-# 繪圖模型表的每列是（模型, modality）一組，靠這兩欄配對出一個模型的兩列。
-_MODEL_COLS = ("model",)
-_MODALITY_COLS = ("modality",)
-
-
-def _image_table(md: str) -> list[list[str]]:
-    """取出「Image generation models」段落裡 Standard 分級的表格。
-
-    這一區的 Markdown 標題不可用（全頁九個「Grouped Pricing Table data」），
-    改用純文字標記夾範圍；其中再取「Standard」到「Batch」之間的第一張表。
-    """
-    section = _named_section(md, IMAGE_SECTION)
+    section = _named_section(md, name)
 
     std = re.search(r"^Standard\s*$", section, re.M)
     if std is None:
-        raise base.FetchError(f"「{IMAGE_SECTION}」底下找不到 Standard 分級標記")
+        raise base.FetchError(f"「{name}」底下找不到 Standard 分級標記")
     section = section[std.end():]
 
-    batch = re.search(r"^Batch\s*$", section, re.M)
-    if batch:
-        section = section[: batch.start()]
+    other_tier = re.search(r"^(Batch|Flex|Fast|Ultrafast)\s*$", section, re.M)
+    if other_tier:
+        section = section[: other_tier.start()]
 
     tables = base.markdown_tables(section)
     if not tables or len(tables[0]) < 2:
-        raise base.FetchError(f"「{IMAGE_SECTION}」Standard 分級底下找不到價格表格")
+        raise base.FetchError(f"「{name}」Standard 分級底下找不到價格表格")
     return tables[0]
+
+
+SPECIALIZED_SECTION = "Specialized models"
+IMAGE_SECTION = "Images"
+
+_MODEL_COLS = ("model",)
+# 專用模型表靠 Category 欄分類；繪圖模型表靠（模型, modality）配對出一個模型的兩列。
+_CATEGORY_COLS = ("category",)
+_MODALITY_COLS = ("modality",)
+
+_CYBER_CATEGORY = re.compile(r"^cyber\b", re.I)
+_CONTEXT_TIER = re.compile(r"\s*\((short|long) context\)\s*$", re.I)
 
 
 def _find_col(header: list[str], candidates: tuple[str, ...], what: str) -> int | None:
@@ -215,6 +209,64 @@ def _parse_table(table: list[list[str]], source_url: str) -> list[dict[str, Any]
         # 讓 diff 沿用舊資料，也不要回傳空清單觸發整批「未再出現」。
         raise base.FetchError("Standard 價格表解析出 0 個模型，列格式可能改了")
 
+    return models
+
+
+def _parse_cyber_table(table: list[list[str]], source_url: str) -> list[dict[str, Any]]:
+    """從專用模型大表挑出 Cyber 列，把短／長情境兩列收斂成一模型一筆。"""
+    header, *rows = table
+
+    col_category = _find_col(header, _CATEGORY_COLS, "分類")
+    col_model = _find_col(header, _MODEL_COLS, "模型名")
+    col_in = _find_col(header, _INPUT_COLS, "輸入價")
+    col_out = _find_col(header, _OUTPUT_COLS, "輸出價")
+    if None in (col_category, col_model, col_in, col_out):
+        raise base.FetchError(
+            f"專用模型價格表欄位對不上（表頭：{header}），頁面結構可能改了"
+        )
+
+    by_model: dict[str, dict[str, list[str]]] = {}
+    for row in rows:
+        if len(row) <= max(col_category, col_model, col_in, col_out) or not row[col_model]:
+            continue
+        if not _CYBER_CATEGORY.match(row[col_category]):
+            continue
+        label = row[col_model]
+        tier = _CONTEXT_TIER.search(label)
+        # 沒標短／長情境的列就是單一價格，當短情境處理。
+        by_model.setdefault(_CONTEXT_TIER.sub("", label), {})[
+            tier.group(1).lower() if tier else "short"
+        ] = row
+
+    models: list[dict[str, Any]] = []
+    for model_id, contexts in by_model.items():
+        short = contexts.get("short")
+        long = contexts.get("long")
+
+        raw: dict[str, Any] = {"tier": TIER, "contexts": contexts}
+        long_in = base.parse_price(long[col_in]) if long else None
+        long_out = base.parse_price(long[col_out]) if long else None
+        if long_in is not None or long_out is not None:
+            raw["long_context_input_per_mtok"] = base.to_mtok(long_in)
+            raw["long_context_output_per_mtok"] = base.to_mtok(long_out)
+            raw["note"] = "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
+
+        # 缺短情境列時價格為 None → needs_review，不拿長情境價頂替。
+        models.append(
+            base.make_model(
+                model_id=model_id,
+                display_name=model_id,
+                input_price_per_mtok=base.to_mtok(base.parse_price(short[col_in])) if short else None,
+                output_price_per_mtok=base.to_mtok(base.parse_price(short[col_out])) if short else None,
+                context_window=None,
+                source_url=source_url,
+                raw=raw,
+                unavailable_fields=("context_window",),
+            )
+        )
+
+    if not models:
+        raise base.FetchError(f"「{SPECIALIZED_SECTION}」表裡找不到 Cyber 分類，頁面結構可能改了")
     return models
 
 
@@ -279,13 +331,12 @@ def collect() -> base.ProviderData:
     md = base.get_markdown(PRICING_MD_URL)
     models = [m for t in _standard_tables(md) for m in _parse_table(t, PRICING_URL)]
 
-    # Cyber 表會重列主表已有的通用模型（2026-10 是 gpt-5.6-sol），同一個 id
-    # 收兩次會在 diff 裡互相覆蓋，以主表為準、只補 Cyber 表獨有的。
+    # 同一個 id 收兩次會在 diff 裡互相覆蓋，以主表為準、只補 Cyber 獨有的。
     seen = {m["id"] for m in models}
-    for table in _cyber_tables(md):
-        models += [m for m in _parse_table(table, PRICING_URL) if m["id"] not in seen]
+    cyber = _parse_cyber_table(_section_standard_table(md, SPECIALIZED_SECTION), PRICING_URL)
+    models += [m for m in cyber if m["id"] not in seen]
 
-    models += _parse_image_table(_image_table(md), PRICING_URL)
+    models += _parse_image_table(_section_standard_table(md, IMAGE_SECTION), PRICING_URL)
 
     data = base.ProviderData(
         display_name=DISPLAY_NAME,

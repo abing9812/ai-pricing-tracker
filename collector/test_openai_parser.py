@@ -131,49 +131,84 @@ check("第二張表依自己的表頭取欄", split["gpt-4o"]["input_price_per_m
 check("第一張表輸出價不被 cached 欄搶走", split["gpt-6-sol"]["output_price_per_mtok"] == 10.0,
       split.get("gpt-6-sol"))
 
-# 9. Cyber models 段落有自己的「### Standard pricing data」標題，主表搜尋只會命中第一個，
-#    要靠區名行另外夾出來；夾的範圍不能吃到下一個段落的表。
-CYBER_PAGE = """
+# 9. 2026-11-10 起 Cyber 併進「Specialized models」大表、繪圖段落改名「Images」。
+#    只取 Standard 分級、只收 Cyber 分類，短／長情境兩列收斂成一筆。
+SECTIONS_PAGE = """
 ### Standard pricing data
 
 | Model | Input | Output |
 | --- | --- | --- |
 | gpt-x | $1.00 | $2.00 |
 
-### Batch pricing data
+Multimodal models
 
-| Model | Input | Output |
-| --- | --- | --- |
-| gpt-x | $0.50 | $1.00 |
+Images
 
-Cyber models
-
-Our latest Daybreak models.
-
-### Standard pricing data
-
-| Model | Short context input | Short context output | Long context input | Long context output |
-| --- | --- | --- | --- | --- |
-| gpt-x | $1.00 | $2.00 | - | - |
-| gpt-x-cyber | $12.50 | $75.00 | - | - |
-
-Life sciences models
+Standard
 
 ### Grouped Pricing Table data
 
-| Model | Input | Output |
-| --- | --- | --- |
-| gpt-bio | $5.00 | $25.00 |
+| Model | Modality | Input | Output | Cached input |
+| --- | --- | --- | --- | --- |
+| gpt-image-x | Image | $8.00 | $30.00 | $2.00 |
+| gpt-image-x | Text | $5.00 | - | $1.25 |
+
+Batch
+
+### Grouped Pricing Table data
+
+| Model | Modality | Input | Output | Cached input |
+| --- | --- | --- | --- | --- |
+| gpt-image-x | Image | $4.00 | $15.00 | $1.00 |
+| gpt-image-x | Text | $2.50 | - | $0.625 |
+
+Specialized models
+
+Standard
+
+### Grouped Pricing Table data
+
+| Category | Model | Input | Output | Cached input |
+| --- | --- | --- | --- | --- |
+| <a id="cyber-models"></a>Cyber — Trusted Access: [Daybreak](https://x/) | gpt-x-cyber (short context) | $20.00 | $100.00 | $2.00 |
+| Cyber — Trusted Access: [Daybreak](https://x/) | gpt-x-cyber (long context) | $40.00 | $150.00 | $4.00 |
+| Cyber — Trusted Access: [Daybreak](https://x/) | gpt-y-cyber (short context) | $12.50 | $75.00 | $1.25 |
+| Cyber — Trusted Access: [Daybreak](https://x/) | gpt-y-cyber (long context) | - | - | - |
+| Cyber — Trusted Access: [Daybreak](https://x/) | gpt-z-cyber (long context) | $9.00 | $9.00 | - |
+| Life Sciences | gpt-bio (short context) | $5.00 | $25.00 | $0.50 |
+
+Fast
+
+### Grouped Pricing Table data
+
+| Category | Model | Input | Output | Cached input |
+| --- | --- | --- | --- | --- |
+| Cyber | gpt-x-cyber (short context) | $99.00 | $99.00 | - |
 """
-cyber = [m for t in op._cyber_tables(CYBER_PAGE) for m in op._parse_table(t, "u")]
-cyber_ids = [m["id"] for m in cyber]
-check("Cyber 段落取到資安模型", "gpt-x-cyber" in cyber_ids, cyber_ids)
-check("Cyber 段落不吃到下一段的表", "gpt-bio" not in cyber_ids, cyber_ids)
-check("Cyber 價格取短情境欄", cyber[-1]["input_price_per_mtok"] == 12.5
-      and cyber[-1]["output_price_per_mtok"] == 75.0, cyber[-1])
-main_ids = [m["id"] for t in op._standard_tables(CYBER_PAGE) for m in op._parse_table(t, "u")]
-check("主表不把 Cyber 段落併進來", main_ids == ["gpt-x"], main_ids)
-check("找不到 Cyber 段落拋錯", raises(lambda: op._cyber_tables(NEW_PAGE)))
+cyber = {m["id"]: m for m in op._parse_cyber_table(
+    op._section_standard_table(SECTIONS_PAGE, op.SPECIALIZED_SECTION), "u")}
+check("只收 Cyber 分類、短長情境收斂成一筆",
+      sorted(cyber) == ["gpt-x-cyber", "gpt-y-cyber", "gpt-z-cyber"], sorted(cyber))
+x = cyber["gpt-x-cyber"]
+check("Cyber 價格取短情境列、不吃 Fast 表", x["input_price_per_mtok"] == 20.0
+      and x["output_price_per_mtok"] == 100.0, x)
+check("Cyber 長情境價記進 raw", x["raw"].get("long_context_input_per_mtok") == 40.0, x["raw"])
+check("長情境列是 '-' 時不覆蓋短情境價", cyber["gpt-y-cyber"]["input_price_per_mtok"] == 12.5
+      and "long_context_input_per_mtok" not in cyber["gpt-y-cyber"]["raw"], cyber["gpt-y-cyber"])
+check("缺短情境列標 needs_review 而非拿長情境價頂替",
+      cyber["gpt-z-cyber"]["input_price_per_mtok"] is None
+      and cyber["gpt-z-cyber"]["field_status"]["input_price_per_mtok"] == "needs_review",
+      cyber["gpt-z-cyber"])
+
+image = op._parse_image_table(op._section_standard_table(SECTIONS_PAGE, op.IMAGE_SECTION), "u")
+check("Images 段落取 Standard 價非 Batch 價", len(image) == 1
+      and image[0]["input_price_per_mtok"] == 5.0 and image[0]["output_price_per_mtok"] == 30.0, image)
+
+main_ids = [m["id"] for t in op._standard_tables(SECTIONS_PAGE) for m in op._parse_table(t, "u")]
+check("主表不把專用模型併進來", main_ids == ["gpt-x"], main_ids)
+check("找不到段落拋錯", raises(lambda: op._section_standard_table(NEW_PAGE, op.SPECIALIZED_SECTION)))
+check("大表裡沒有 Cyber 分類拋錯", raises(lambda: op._parse_cyber_table(
+    [["Category", "Model", "Input", "Output"], ["Codex", "gpt-c", "$1.00", "$2.00"]], "u")))
 
 print("\n" + (f"{len(fails)} 個測試失敗" if fails else "全部通過"))
 sys.exit(1 if fails else 0)

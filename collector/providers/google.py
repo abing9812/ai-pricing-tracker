@@ -48,8 +48,9 @@ _OUTPUT_LABEL = re.compile(r"^output price", re.I)
 
 # 付費欄明寫「Not available」＝該模型沒有付費層（例如 Gemma 4 只有免費層），
 # 那是官方公佈的事實，不是解析失敗 → 標 unavailable，不進待覆核區。
-# 只認整格就是這個字：空格或其他讀不懂的內容仍要標 needs_review。
-_NOT_AVAILABLE = re.compile(r"^\s*not available\s*$", re.I)
+# gemini-decision 的輸出欄寫「Not applicable (0 output tokens)」同理：它不產生輸出 token。
+# 只認整格就是這些字：空格或其他讀不懂的內容仍要標 needs_review。
+_NOT_AVAILABLE = re.compile(r"^\s*not (available|applicable(\s*\(0 output tokens\))?)\s*$", re.I)
 
 # 表頭寫「per 1M tokens in USD」，但個別格子可能偷渡別的單位，例如
 # gemini-2.5-flash-image 的輸出價是「$0.039 per image」。直接吃下去會在儀表板上
