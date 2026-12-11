@@ -1071,5 +1071,68 @@
     "model": "gemini-nano-banana-3",
     "type": "new_model",
     "source_url": "https://aistudio.google.com/docs/pricing#gemini-nano-banana-3"
+  },
+  {
+    "date": "2026-12-11",
+    "provider": "openai",
+    "model": "gpt-5",
+    "type": "removed_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-11",
+    "provider": "openai",
+    "model": "gpt-5-mini",
+    "type": "removed_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-11",
+    "provider": "openai",
+    "model": "gpt-5-nano",
+    "type": "removed_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-11",
+    "provider": "openai",
+    "model": "gpt-5-pro",
+    "type": "removed_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-11",
+    "provider": "openai",
+    "model": "o3-pro",
+    "type": "removed_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-11",
+    "provider": "openai",
+    "model": "o3",
+    "type": "removed_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-11",
+    "provider": "google",
+    "model": "gemini-transcribe-1",
+    "type": "new_model",
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-transcribe-1"
+  },
+  {
+    "date": "2026-12-11",
+    "provider": "google",
+    "model": "gemini-transcribe-live-1",
+    "type": "new_model",
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-transcribe-live-1"
+  },
+  {
+    "date": "2026-12-11",
+    "provider": "google",
+    "model": "gemini-omni-1.1-flash",
+    "type": "removed_model",
+    "source_url": "https://aistudio.google.com/docs/pricing#gemini-omni-1.1-flash"
   }
 ]
