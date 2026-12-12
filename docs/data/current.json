@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:36:26Z",
+  "generated_at": "2026-12-12T15:37:22Z",
   "providers": {
     "openai": {
       "display_name": "OpenAI",
@@ -1754,15 +1754,15 @@
           "url": "https://www.anthropic.com/legal/aup",
           "content_hash": "sha256:0dc2c74e78d5fce3bdc51b2774cb6ad48e336147900ec5fc0779c856bfacc66a",
           "hash_method": "body-v2",
-          "acknowledged_at": "2026-12-08",
-          "last_changed": "2026-12-12",
           "needs_review": true,
           "review_reasons": [
             "2026-12-12 政策頁內容有變動，請人工檢視"
           ],
           "pending_reviews": [
             "2026-12-12 政策頁內容有變動，請人工檢視"
-          ]
+          ],
+          "acknowledged_at": "2026-12-08",
+          "last_changed": "2026-12-12"
         }
       ],
       "needs_review": true
