@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:40:45Z",
+  "generated_at": "2026-12-15T10:52:45Z",
   "providers": {
     "openai": {
       "display_name": "OpenAI",
@@ -40,7 +40,7 @@
             "long_context_output_per_mtok": 60.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-12-12"
         },
         {
@@ -76,7 +76,7 @@
             "long_context_output_per_mtok": 15.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-12-08"
         },
         {
@@ -112,7 +112,7 @@
             "long_context_output_per_mtok": 7.5,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-10-26"
         },
         {
@@ -148,7 +148,7 @@
             "long_context_output_per_mtok": 0.75,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-23"
         },
         {
@@ -184,7 +184,7 @@
             "long_context_output_per_mtok": 60.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-12-08"
         },
         {
@@ -220,7 +220,7 @@
             "long_context_output_per_mtok": 75.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-04"
         },
         {
@@ -256,7 +256,7 @@
             "long_context_output_per_mtok": 15.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-29"
         },
         {
@@ -292,7 +292,7 @@
             "long_context_output_per_mtok": 15.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-23"
         },
         {
@@ -328,7 +328,7 @@
             "long_context_output_per_mtok": 45.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-12-08"
         },
         {
@@ -364,7 +364,7 @@
             "long_context_output_per_mtok": 18.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-31"
         },
         {
@@ -400,7 +400,7 @@
             "long_context_output_per_mtok": 1.8,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-31"
         },
         {
@@ -436,7 +436,7 @@
             "long_context_output_per_mtok": 45.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -472,7 +472,7 @@
             "long_context_output_per_mtok": 270.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -508,7 +508,7 @@
             "long_context_output_per_mtok": 22.5,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -544,7 +544,7 @@
             "long_context_output_per_mtok": 270.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -570,7 +570,7 @@
               "$0.075"
             ]
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -596,7 +596,7 @@
               "$0.02"
             ]
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -622,7 +622,7 @@
               "$0.175"
             ]
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -648,7 +648,7 @@
               "-"
             ]
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -674,7 +674,7 @@
               "$0.125"
             ]
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -700,7 +700,7 @@
               "$0.50"
             ]
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -726,7 +726,7 @@
               "$0.10"
             ]
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -752,7 +752,7 @@
               "$1.25"
             ]
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -778,7 +778,7 @@
               "$0.075"
             ]
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -820,7 +820,7 @@
             "long_context_output_per_mtok": 150.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-11-05"
         },
         {
@@ -859,7 +859,7 @@
               ]
             }
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-10-21"
         },
         {
@@ -898,7 +898,7 @@
               ]
             }
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-10-21"
         },
         {
@@ -935,7 +935,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-11-05"
         },
         {
@@ -972,7 +972,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-11-05"
         },
         {
@@ -1009,7 +1009,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-09"
         },
         {
@@ -1046,7 +1046,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-09"
         },
         {
@@ -1083,7 +1083,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-31"
         },
         {
@@ -1319,7 +1319,7 @@
             "input": "$8 / MTok",
             "output": "$40 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-11-09"
         },
         {
@@ -1340,7 +1340,7 @@
             "input": "$8 / MTok",
             "output": "$40 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-11-09"
         },
         {
@@ -1361,7 +1361,7 @@
             "input": "$10 / MTok",
             "output": "$50 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-03"
         },
         {
@@ -1382,7 +1382,7 @@
             "input": "$10 / MTok",
             "output": "$50 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-03"
         },
         {
@@ -1403,7 +1403,7 @@
             "input": "$10 / MTok",
             "output": "$50 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1424,7 +1424,7 @@
             "input": "$10 / MTok",
             "output": "$50 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1445,7 +1445,7 @@
             "input": "$4 / MTok",
             "output": "$20 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-22"
         },
         {
@@ -1466,7 +1466,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-25"
         },
         {
@@ -1487,7 +1487,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1508,7 +1508,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1529,7 +1529,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1550,7 +1550,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1571,7 +1571,7 @@
             "input": "$15 / MTok",
             "output": "$75 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1592,7 +1592,7 @@
             "input": "$15 / MTok",
             "output": "$75 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1613,7 +1613,7 @@
             "input": "$2 / MTok",
             "output": "$10 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-28"
         },
         {
@@ -1634,7 +1634,7 @@
             "input": "$2 / MTok3",
             "output": "$10 / MTok3"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-08-12"
         },
         {
@@ -1655,7 +1655,7 @@
             "input": "$3 / MTok",
             "output": "$15 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1676,7 +1676,7 @@
             "input": "$3 / MTok",
             "output": "$15 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1697,7 +1697,7 @@
             "input": "$3 / MTok",
             "output": "$15 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         },
         {
@@ -1723,7 +1723,7 @@
               "output": "$2.50 / MTok"
             }
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-10-07"
         },
         {
@@ -1744,7 +1744,7 @@
             "input": "$1 / MTok",
             "output": "$5 / MTok"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-07-17"
         }
       ],
@@ -1771,7 +1771,8 @@
       "display_name": "Google Gemini",
       "pricing_url": "https://aistudio.google.com/docs/pricing",
       "news_url": "https://aistudio.google.com/docs/changelog",
-      "fetch_status": "ok",
+      "fetch_status": "failed",
+      "fetch_error": "抓取失敗：定價頁解析出 0 個模型，頁面結構可能改了",
       "models": [
         {
           "id": "gemini-4-carbon",
@@ -1792,7 +1793,11 @@
           },
           "last_seen": "2026-12-14",
           "acknowledged_at": "2026-12-08",
-          "last_changed": "2026-12-01"
+          "last_changed": "2026-12-01",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-4-neon",
@@ -1812,7 +1817,11 @@
             "output": "$15.00"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-11-18"
+          "last_changed": "2026-11-18",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-4-hydrogen",
@@ -1832,7 +1841,11 @@
             "output": "$7.50"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-11-12"
+          "last_changed": "2026-11-12",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-4-live",
@@ -1852,7 +1865,11 @@
             "output": "$4.50 (text) $12.00 or $0.018/min (audio)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-12-02"
+          "last_changed": "2026-12-02",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-4-live-translate",
@@ -1872,7 +1889,11 @@
             "output": "$21.00 or $0.0315/min* (audio)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-12-02"
+          "last_changed": "2026-12-02",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-transcribe-1",
@@ -1892,7 +1913,11 @@
             "output": "$7.50 or $0.0013/min* (text)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-12-11"
+          "last_changed": "2026-12-11",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-transcribe-live-1",
@@ -1912,7 +1937,11 @@
             "output": "$15.00 or $0.0026/min* (text)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-12-11"
+          "last_changed": "2026-12-11",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-4-argon",
@@ -1933,7 +1962,11 @@
           },
           "last_seen": "2026-12-14",
           "acknowledged_at": "2026-12-08",
-          "last_changed": "2026-12-01"
+          "last_changed": "2026-12-01",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.8-flash",
@@ -1953,7 +1986,11 @@
             "output": "$3.75 through December 31, 2026. $7.50 starting January 1, 2027."
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-09-02"
+          "last_changed": "2026-09-02",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.6-flash",
@@ -1973,7 +2010,11 @@
             "output": "$3.75 through December 31, 2026. $7.50 starting January 1, 2027."
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-08-14"
+          "last_changed": "2026-08-14",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.5-transcribe",
@@ -1993,7 +2034,11 @@
             "output": "$12.00 or $0.002/min* (text)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-08-27"
+          "last_changed": "2026-08-27",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.5-transcribe-live",
@@ -2013,7 +2058,11 @@
             "output": "$21.00 or $0.004/min* (text)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-08-27"
+          "last_changed": "2026-08-27",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.5-flash-lite",
@@ -2033,7 +2082,11 @@
             "output": "$2.50"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-22"
+          "last_changed": "2026-07-22",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "genie-4",
@@ -2053,7 +2106,11 @@
             "output": "$9.00 (text) $17.50 (video, audio included)*"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-11-19"
+          "last_changed": "2026-11-19",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-omni-1.2-flash",
@@ -2073,7 +2130,11 @@
             "output": "$9.00 (text) $12.00 (video)*"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-11-07"
+          "last_changed": "2026-11-07",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.8-live",
@@ -2093,7 +2154,11 @@
             "output": "$4.50 (text) $12.00 or $0.018/min (audio)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-09-15"
+          "last_changed": "2026-09-15",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.5-live-translate-preview",
@@ -2113,7 +2178,11 @@
             "output": "$21.00 or $0.0315/min* (audio)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-08-06"
+          "last_changed": "2026-08-06",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.1-flash-lite",
@@ -2133,7 +2202,11 @@
             "output": "$1.50"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.1-pro-preview",
@@ -2153,7 +2226,11 @@
             "output": "$12.00, prompts <= 200k tokens $18.00, prompts > 200k"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-nano-banana-3",
@@ -2173,7 +2250,11 @@
             "output": "$7.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K image, $0.0504 per 2K image, $0.113 per 4K image, and $0.3402 per 8K image."
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-12-08"
+          "last_changed": "2026-12-08",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-nano-banana-2.1",
@@ -2193,7 +2274,11 @@
             "output": "$7.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K image, $0.0504 per 2K image, and $0.113 per 4K image*."
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-10-06"
+          "last_changed": "2026-10-06",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.1-flash-image",
@@ -2214,7 +2299,11 @@
             "output": "$3 (text and thinking) $60.00 (images) Equivalent to $0.045 per 0.5K image $0.067 per 1K image, $0.101 per 2K image, and $0.151 per 4K image."
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.1-flash-lite-image",
@@ -2235,7 +2324,11 @@
             "output": "$1.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K resolution image*"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.8-flash-tts",
@@ -2255,7 +2348,11 @@
             "output": "$9.00 (audio) through December 31, 2026. $18.00 (audio) starting January 1, 2027. Equivalent to $0.00225 per 10s audio through December 31, 2026. Equivalent to $0.0045 per 10s audio starting January 1, 2027."
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-09-23"
+          "last_changed": "2026-09-23",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.8-flash-lite-tts",
@@ -2275,7 +2372,11 @@
             "output": "$6.00 (audio) through December 31, 2026. $12.00 (audio) starting January 1, 2027. Equivalent to $0.0015 per 10s audio through December 31, 2026. Equivalent to $0.003 per 10s audio starting January 1, 2027."
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-09-23"
+          "last_changed": "2026-09-23",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3.1-flash-tts-preview",
@@ -2295,7 +2396,11 @@
             "output": "$20.00 (audio)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3-flash-preview",
@@ -2315,7 +2420,11 @@
             "output": "$3.00"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-3-pro-image",
@@ -2336,7 +2445,11 @@
             "output": "$12.00 (text and thinking) $120.00 (images) Equivalent to $0.134 per 1K/2K image and $0.24 per 4K image"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-2.5-flash-lite",
@@ -2356,7 +2469,11 @@
             "output": "$0.40"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-2.5-flash-native-audio",
@@ -2376,7 +2493,11 @@
             "output": "$2.00 (text) $12.00 (audio)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-11-07"
+          "last_changed": "2026-11-07",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-2.5-flash-image",
@@ -2397,7 +2518,11 @@
             "output": "$0.039 per image*"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-2.5-flash-preview-tts",
@@ -2417,7 +2542,11 @@
             "output": "$10.00 (audio)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-2.5-pro-preview-tts",
@@ -2437,7 +2566,11 @@
             "output": "$20.00 (audio)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-07-17"
+          "last_changed": "2026-07-17",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-decision",
@@ -2457,7 +2590,11 @@
             "output": "Not applicable (0 output tokens)"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-11-11"
+          "last_changed": "2026-11-11",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-embedding-2",
@@ -2476,7 +2613,11 @@
             "input": "$0.20"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-09-13"
+          "last_changed": "2026-09-13",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-embedding",
@@ -2495,7 +2636,11 @@
             "input": "$0.15"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-10-29"
+          "last_changed": "2026-10-29",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-robotics-er-2",
@@ -2515,7 +2660,11 @@
             "output": "$5.00 through December 31, 2026. $10.00 starting January 1, 2027."
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-09-08"
+          "last_changed": "2026-09-08",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-robotics-er-2-streaming",
@@ -2535,7 +2684,11 @@
             "output": "$5.00 through December 31, 2026. $10.00 starting January 1, 2027."
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-09-08"
+          "last_changed": "2026-09-08",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemma-4",
@@ -2555,7 +2708,11 @@
             "output": "Not available"
           },
           "last_seen": "2026-12-14",
-          "last_changed": "2026-09-11"
+          "last_changed": "2026-09-11",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         },
         {
           "id": "gemini-omni-1.1-flash",
@@ -2580,7 +2737,8 @@
           "missing_since": "2026-12-11",
           "needs_review": true,
           "review_reasons": [
-            "2026-12-11 起來源就沒再出現，已保留舊資料待確認是否真的下架"
+            "2026-12-11 起來源就沒再出現，已保留舊資料待確認是否真的下架",
+            "本次抓取失敗，畫面上是上次的資料"
           ]
         }
       ],
@@ -2591,16 +2749,17 @@
           "content_hash": "sha256:91bf649bc31bf192c33d7394c5e2faa71314eff20f95987c4858870be5a832a4",
           "hash_method": "body-v2",
           "acknowledged_at": "2026-12-08",
-          "last_changed": "2026-12-02"
+          "last_changed": "2026-12-02",
+          "needs_review": true,
+          "review_reasons": [
+            "本次抓取失敗，畫面上是上次的資料"
+          ]
         }
       ],
-      "notes": [
-        "context window 官方定價頁未提供；價格取付費層 standard 分級，多 modality 或分段計價的模型顯示的是第一個（最基礎）數字，詳情請點官方連結。",
-        "lyria-3-5 的計價單位不是每百萬 token（表頭：Feature | Free Tier | Paid Tier, per request in USD），已略過。",
-        "lyria-3 的計價單位不是每百萬 token（表頭：Feature | Free Tier | Paid Tier, per request in USD），已略過。",
-        "pricing-for-agents 的計價單位不是每百萬 token（表頭：Feature | Model | Tools），已略過。"
-      ],
-      "needs_review": true
+      "needs_review": true,
+      "review_reasons": [
+        "抓取失敗：定價頁解析出 0 個模型，頁面結構可能改了"
+      ]
     },
     "deepseek": {
       "display_name": "DeepSeek",
@@ -2630,7 +2789,7 @@
             "input_cache_miss_off_peak": "$0.15",
             "output_off_peak": "$0.6"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "last_changed": "2026-09-10"
         },
         {
@@ -2655,7 +2814,7 @@
             "input_cache_miss_off_peak": "$0.66",
             "output_off_peak": "$1.98"
           },
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "acknowledged_at": "2026-09-03",
           "last_changed": "2026-08-18"
         }
