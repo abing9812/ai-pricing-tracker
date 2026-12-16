@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:21:09Z",
+  "generated_at": "2026-12-16T06:38:50Z",
   "providers": {
     "openai": {
       "display_name": "OpenAI",
@@ -40,7 +40,7 @@
             "long_context_output_per_mtok": 60.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-12-12"
         },
         {
@@ -76,7 +76,7 @@
             "long_context_output_per_mtok": 15.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-12-08"
         },
         {
@@ -112,7 +112,7 @@
             "long_context_output_per_mtok": 7.5,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-10-26"
         },
         {
@@ -148,7 +148,7 @@
             "long_context_output_per_mtok": 0.75,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-23"
         },
         {
@@ -184,7 +184,7 @@
             "long_context_output_per_mtok": 60.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-12-08"
         },
         {
@@ -220,7 +220,7 @@
             "long_context_output_per_mtok": 75.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-04"
         },
         {
@@ -256,7 +256,7 @@
             "long_context_output_per_mtok": 15.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-29"
         },
         {
@@ -292,7 +292,7 @@
             "long_context_output_per_mtok": 15.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-23"
         },
         {
@@ -328,7 +328,7 @@
             "long_context_output_per_mtok": 45.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-12-08"
         },
         {
@@ -364,7 +364,7 @@
             "long_context_output_per_mtok": 18.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-31"
         },
         {
@@ -400,7 +400,7 @@
             "long_context_output_per_mtok": 1.8,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-31"
         },
         {
@@ -436,7 +436,7 @@
             "long_context_output_per_mtok": 45.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -472,7 +472,7 @@
             "long_context_output_per_mtok": 270.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -508,7 +508,7 @@
             "long_context_output_per_mtok": 22.5,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -544,7 +544,7 @@
             "long_context_output_per_mtok": 270.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -570,7 +570,7 @@
               "$0.075"
             ]
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -596,7 +596,7 @@
               "$0.02"
             ]
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -622,7 +622,7 @@
               "$0.175"
             ]
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -648,7 +648,7 @@
               "-"
             ]
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -674,7 +674,7 @@
               "$0.125"
             ]
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -700,7 +700,7 @@
               "$0.50"
             ]
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -726,7 +726,7 @@
               "$0.10"
             ]
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -752,7 +752,7 @@
               "$1.25"
             ]
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -778,7 +778,7 @@
               "$0.075"
             ]
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -820,7 +820,7 @@
             "long_context_output_per_mtok": 150.0,
             "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-11-05"
         },
         {
@@ -859,7 +859,7 @@
               ]
             }
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-10-21"
         },
         {
@@ -898,7 +898,7 @@
               ]
             }
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-10-21"
         },
         {
@@ -935,7 +935,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-11-05"
         },
         {
@@ -972,7 +972,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-11-05"
         },
         {
@@ -1009,7 +1009,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-09"
         },
         {
@@ -1046,7 +1046,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-09"
         },
         {
@@ -1083,7 +1083,7 @@
             },
             "note": "輸入價＝文字提示、輸出價＝圖片輸出（每百萬 token）；圖片輸入與快取價見 modalities 各列"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-31"
         },
         {
@@ -1283,10 +1283,17 @@
         {
           "label": "Usage policies",
           "url": "https://openai.com/policies/usage-policies/",
-          "content_hash": "sha256:8cf06694c49a3bff312e8f4727c76c0ccc457322a321d3e835ee302956ce8dde",
+          "content_hash": "sha256:1e8aa3ab0131734c290d288d1083019f6465f3ce41ab37f1b788446850540aad",
           "hash_method": "body-v2",
           "acknowledged_at": "2026-11-07",
-          "last_changed": "2026-11-07"
+          "last_changed": "2026-12-16",
+          "needs_review": true,
+          "review_reasons": [
+            "2026-12-16 政策頁內容有變動，請人工檢視"
+          ],
+          "pending_reviews": [
+            "2026-12-16 政策頁內容有變動，請人工檢視"
+          ]
         }
       ],
       "notes": [
@@ -1319,7 +1326,7 @@
             "input": "$8 / MTok",
             "output": "$40 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-11-09"
         },
         {
@@ -1340,7 +1347,7 @@
             "input": "$8 / MTok",
             "output": "$40 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-11-09"
         },
         {
@@ -1361,7 +1368,7 @@
             "input": "$10 / MTok",
             "output": "$50 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-03"
         },
         {
@@ -1382,7 +1389,7 @@
             "input": "$10 / MTok",
             "output": "$50 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-03"
         },
         {
@@ -1403,7 +1410,7 @@
             "input": "$10 / MTok",
             "output": "$50 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1424,7 +1431,7 @@
             "input": "$10 / MTok",
             "output": "$50 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1445,7 +1452,7 @@
             "input": "$4 / MTok",
             "output": "$20 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-22"
         },
         {
@@ -1466,7 +1473,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-25"
         },
         {
@@ -1487,7 +1494,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1508,7 +1515,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1529,7 +1536,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1550,7 +1557,7 @@
             "input": "$5 / MTok",
             "output": "$25 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1571,7 +1578,7 @@
             "input": "$15 / MTok",
             "output": "$75 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1592,7 +1599,7 @@
             "input": "$15 / MTok",
             "output": "$75 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1613,7 +1620,7 @@
             "input": "$2 / MTok",
             "output": "$10 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-28"
         },
         {
@@ -1634,7 +1641,7 @@
             "input": "$2 / MTok3",
             "output": "$10 / MTok3"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-08-12"
         },
         {
@@ -1655,7 +1662,7 @@
             "input": "$3 / MTok",
             "output": "$15 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1676,7 +1683,7 @@
             "input": "$3 / MTok",
             "output": "$15 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1697,7 +1704,7 @@
             "input": "$3 / MTok",
             "output": "$15 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         },
         {
@@ -1723,7 +1730,7 @@
               "output": "$2.50 / MTok"
             }
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-10-07"
         },
         {
@@ -1744,7 +1751,7 @@
             "input": "$1 / MTok",
             "output": "$5 / MTok"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-07-17"
         }
       ],
@@ -2789,7 +2796,7 @@
             "input_cache_miss_off_peak": "$0.15",
             "output_off_peak": "$0.6"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "last_changed": "2026-09-10"
         },
         {
@@ -2814,7 +2821,7 @@
             "input_cache_miss_off_peak": "$0.66",
             "output_off_peak": "$1.98"
           },
-          "last_seen": "2026-12-15",
+          "last_seen": "2026-12-16",
           "acknowledged_at": "2026-09-03",
           "last_changed": "2026-08-18"
         }
