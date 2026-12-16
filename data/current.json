@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:38:50Z",
+  "generated_at": "2026-12-16T12:26:59Z",
   "providers": {
     "openai": {
       "display_name": "OpenAI",
@@ -1285,15 +1285,15 @@
           "url": "https://openai.com/policies/usage-policies/",
           "content_hash": "sha256:1e8aa3ab0131734c290d288d1083019f6465f3ce41ab37f1b788446850540aad",
           "hash_method": "body-v2",
-          "acknowledged_at": "2026-11-07",
-          "last_changed": "2026-12-16",
           "needs_review": true,
           "review_reasons": [
             "2026-12-16 政策頁內容有變動，請人工檢視"
           ],
           "pending_reviews": [
             "2026-12-16 政策頁內容有變動，請人工檢視"
-          ]
+          ],
+          "acknowledged_at": "2026-11-07",
+          "last_changed": "2026-12-16"
         }
       ],
       "notes": [
