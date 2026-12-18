@@ -1155,5 +1155,12 @@
     "type": "policy_change",
     "label": "Usage policies",
     "source_url": "https://openai.com/policies/usage-policies/"
+  },
+  {
+    "date": "2026-12-18",
+    "provider": "openai",
+    "type": "policy_change",
+    "label": "Usage policies",
+    "source_url": "https://openai.com/policies/usage-policies/"
   }
 ]
