@@ -1162,5 +1162,26 @@
     "type": "policy_change",
     "label": "Usage policies",
     "source_url": "https://openai.com/policies/usage-policies/"
+  },
+  {
+    "date": "2026-12-21",
+    "provider": "openai",
+    "model": "gpt-6.2-cyber",
+    "type": "new_model",
+    "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-12-21",
+    "provider": "anthropic",
+    "model": "claude-opus-5.6",
+    "type": "new_model",
+    "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+    "date": "2026-12-21",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5.6",
+    "type": "new_model",
+    "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
   }
 ]

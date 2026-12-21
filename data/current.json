@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:17:24Z",
+  "generated_at": "2026-12-21T21:43:12Z",
   "providers": {
     "openai": {
       "display_name": "OpenAI",
@@ -782,6 +782,48 @@
           "last_changed": "2026-07-17"
         },
         {
+          "id": "gpt-6.2-cyber",
+          "display_name": "gpt-6.2-cyber",
+          "input_price_per_mtok": 40.0,
+          "output_price_per_mtok": 200.0,
+          "context_window": null,
+          "currency": "USD",
+          "source_url": "https://developers.openai.com/api/docs/pricing",
+          "field_status": {
+            "input_price_per_mtok": "ok",
+            "output_price_per_mtok": "ok",
+            "context_window": "unavailable"
+          },
+          "raw": {
+            "tier": "standard",
+            "contexts": {
+              "short": [
+                "Cyber — Trusted Access: Daybreak",
+                "gpt-6.2-cyber (short context)",
+                "$40.00",
+                "$200.00",
+                "$2.00",
+                "$50.00",
+                "$100.00"
+              ],
+              "long": [
+                "Cyber — Trusted Access: Daybreak",
+                "gpt-6.2-cyber (long context)",
+                "$80.00",
+                "$300.00",
+                "$4.00",
+                "$100.00",
+                "$200.00"
+              ]
+            },
+            "long_context_input_per_mtok": 80.0,
+            "long_context_output_per_mtok": 300.0,
+            "note": "標準（短情境）區間價；長情境請求官方另計價，見 raw 欄位"
+          },
+          "last_seen": "2026-12-21",
+          "last_changed": "2026-12-21"
+        },
+        {
           "id": "gpt-6-cyber",
           "display_name": "gpt-6-cyber",
           "input_price_per_mtok": 20.0,
@@ -1437,8 +1479,8 @@
           "last_changed": "2026-07-17"
         },
         {
-          "id": "claude-opus-5.5",
-          "display_name": "Claude Opus 5.5",
+          "id": "claude-opus-5.6",
+          "display_name": "Claude Opus 5.6",
           "input_price_per_mtok": 4.0,
           "output_price_per_mtok": 20.0,
           "context_window": 1000000,
@@ -1448,6 +1490,27 @@
             "input_price_per_mtok": "ok",
             "output_price_per_mtok": "ok",
             "context_window": "ok"
+          },
+          "raw": {
+            "label": "Claude Opus 5.6",
+            "input": "$4 / MTok",
+            "output": "$20 / MTok"
+          },
+          "last_seen": "2026-12-21",
+          "last_changed": "2026-12-21"
+        },
+        {
+          "id": "claude-opus-5.5",
+          "display_name": "Claude Opus 5.5",
+          "input_price_per_mtok": 4.0,
+          "output_price_per_mtok": 20.0,
+          "context_window": null,
+          "currency": "USD",
+          "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "field_status": {
+            "input_price_per_mtok": "ok",
+            "output_price_per_mtok": "ok",
+            "context_window": "unavailable"
           },
           "raw": {
             "label": "Claude Opus 5.5",
@@ -1605,8 +1668,8 @@
           "last_changed": "2026-07-17"
         },
         {
-          "id": "claude-sonnet-5.5",
-          "display_name": "Claude Sonnet 5.5",
+          "id": "claude-sonnet-5.6",
+          "display_name": "Claude Sonnet 5.6",
           "input_price_per_mtok": 2.0,
           "output_price_per_mtok": 10.0,
           "context_window": 1000000,
@@ -1616,6 +1679,27 @@
             "input_price_per_mtok": "ok",
             "output_price_per_mtok": "ok",
             "context_window": "ok"
+          },
+          "raw": {
+            "label": "Claude Sonnet 5.6",
+            "input": "$2 / MTok",
+            "output": "$10 / MTok"
+          },
+          "last_seen": "2026-12-21",
+          "last_changed": "2026-12-21"
+        },
+        {
+          "id": "claude-sonnet-5.5",
+          "display_name": "Claude Sonnet 5.5",
+          "input_price_per_mtok": 2.0,
+          "output_price_per_mtok": 10.0,
+          "context_window": null,
+          "currency": "USD",
+          "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "field_status": {
+            "input_price_per_mtok": "ok",
+            "output_price_per_mtok": "ok",
+            "context_window": "unavailable"
           },
           "raw": {
             "label": "Claude Sonnet 5.5",
